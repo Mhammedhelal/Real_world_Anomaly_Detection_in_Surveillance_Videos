@@ -53,7 +53,7 @@ User → [Web App] ──── REST/Base64 frames ────► [AI Service �
 
 > **Web developers:** refer to the companion repository for setup, UI, and authentication.
 
-- **Web Repository:** [Surveillance Cameras Management System](https://github.com/Moaiad911/Surveillance-Cameras)
+- **Web Repository:** [Surveillance Cameras Management System](https://github.com/superiorshipet/Surveillance-Cameras)
 
 ### Integration Point
 
@@ -374,4 +374,4 @@ pytest tests/ -n 4
 ---
 
 > **This repository is the AI inference service only.**  
-> For the complete system including UI, authentication, and camera management, see the [web repository](https://github.com/your-org/your-web-repo).
+> For the complete system including UI, authentication, and camera management, see the [web repository](https://github.com/superiorshipet/Surveillance-Cameras).
